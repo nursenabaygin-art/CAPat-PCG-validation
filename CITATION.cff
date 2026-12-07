@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the manuscript below and the BMD-HS dataset paper."
+title: "CAPat-PCG-validation: segment-level versus participant-level validation of a citric acid graph pattern model for phonocardiogram classification"
+type: software
+license: MIT
+authors:
+  - family-names: Ozturk
+    given-names: Fadile
+    affiliation: "Department of Computer Engineering, Erzurum Technical University, Erzurum, Türkiye"
+    email: fadile.ozturk97@erzurum.edu.tr
+  - family-names: Baygin
+    given-names: Nursena
+    affiliation: "Department of Computer Engineering, Erzurum Technical University, Erzurum, Türkiye"
+    email: nursena.baygin@erzurum.edu.tr
+    orcid: "https://orcid.org/0000-0003-4457-5503"
+preferred-citation:
+  type: article
+  title: "Segment-level versus participant-level validation of a citric acid graph pattern model for phonocardiogram classification of valvular heart disease"
+  authors:
+    - family-names: Ozturk
+      given-names: Fadile
+    - family-names: Baygin
+      given-names: Nursena
+  status: submitted
+  year: 2026
